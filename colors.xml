@@ -1,0 +1,9 @@
+<resources>
+    <color name="black_bg">#090909</color>
+    <color name="panel">#151515</color>
+    <color name="panel_2">#1D1D1D</color>
+    <color name="gold">#F2B84B</color>
+    <color name="white">#FFFFFF</color>
+    <color name="muted">#A7A7A7</color>
+    <color name="green">#57C785</color>
+</resources>
